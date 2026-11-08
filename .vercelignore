@@ -1,0 +1,4 @@
+# Archivos internos: no se publican en Vercel
+*.py
+*.sh
+*.md
