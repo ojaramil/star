@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>S.T.A.R. · Asperger para Asperger</title>
+<script>/* Vercel sirve /star-3d sin redirigir: sin la barra final fallan las rutas relativas */ if (!/\/(index\.html)?$/.test(location.pathname)) location.replace(location.pathname + '/' + location.search);</script>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<canvas id="mundo" aria-hidden="true"></canvas>
+<header>
+  <div class="marca"><h1>S.T.A.R.</h1><p>Sistema de Training para Autonomía y Relaciones</p></div>
+  <div class="mandos">
+    <a id="versiones" href="../app-star.html">Versiones</a>
+    <button id="calma" type="button" aria-pressed="false">Modo tranquilo</button>
+    <div class="modos" role="group" aria-label="Versión"><button type="button" data-modo="3d">3D</button><button type="button" data-modo="2d">2D</button></div>
+  </div>
+</header>
+<nav id="islas" aria-label="Islas"></nav>
+<main id="panel" tabindex="-1" aria-live="polite"></main>
+<noscript>Esta experiencia necesita JavaScript.</noscript>
+<script src="../protect.js"></script>
+<script src="datos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

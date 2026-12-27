@@ -4,5 +4,12 @@
 User-agent: *
 Disallow: /
 
+# Los buscadores solo entran en star-3d/ para poder leer su aviso «noindex».
+# Si se les bloquea, Google puede mostrar la dirección aunque no lea la página.
+User-agent: Googlebot
+User-agent: Bingbot
+Allow: /star-3d/
+Disallow: /
+
 # No indexar ninguna página
 Noindex: /
